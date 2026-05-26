@@ -1,0 +1,18 @@
+# Core AI / Computer Vision
+ultralytics>=8.2.0
+opencv-python>=4.9.0
+numpy>=1.24.0
+
+# Web server — threading mode (works on Windows/Mac/Linux/Pi)
+flask>=3.0.0
+flask-socketio>=5.3.0
+# NOTE: do NOT install eventlet — it breaks on Windows
+# threading mode is used instead (set in app.py)
+
+# Utilities
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# SMS alerts (optional — leave blank in .env to skip)
+twilio>=9.0.0

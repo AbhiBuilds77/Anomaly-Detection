@@ -1,0 +1,1382 @@
+[
+  {
+    "timestamp": "2026-04-23T12:18:19.555031",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.914,
+          "box": [
+            188,
+            174,
+            564,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1776926892.3687563
+    },
+    "image": "alert_clips\\robbery_20260423_121812.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T12:18:31.442845",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 1,
+      "no_mask_count": 1,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 1.0,
+          "box": [
+            134,
+            163,
+            552,
+            478
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1776926905.3348925
+    },
+    "image": "alert_clips\\mask_20260423_121825.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T12:24:25.119320",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.862,
+          "box": [
+            142,
+            181,
+            550,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1776927242.9808934
+    },
+    "image": "alert_clips\\robbery_20260423_122403.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T13:59:39.647527",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 2,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.888,
+          "box": [
+            66,
+            0,
+            544,
+            478
+          ],
+          "type": "anomaly"
+        },
+        {
+          "label": "person",
+          "conf": 0.539,
+          "box": [
+            492,
+            0,
+            638,
+            475
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 2,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1776932972.8114128
+    },
+    "image": "alert_clips\\robbery_20260423_135933.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T13:59:44.770971",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 2,
+      "no_mask_count": 2,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 1.0,
+          "box": [
+            66,
+            0,
+            544,
+            478
+          ],
+          "type": "mask"
+        },
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 1.0,
+          "box": [
+            492,
+            0,
+            638,
+            475
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1776932973.1751523
+    },
+    "image": "alert_clips\\mask_20260423_135940.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T13:59:50.846516",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.451,
+          "box": [
+            538,
+            6,
+            640,
+            477
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1776932985.1971378
+    },
+    "image": "alert_clips\\fire_20260423_135945.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T13:59:59.006172",
+    "type": "weapon",
+    "details": {
+      "type": "weapon",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "gun",
+          "conf": 0.534,
+          "box": [
+            556,
+            118,
+            638,
+            358
+          ],
+          "type": "weapon"
+        }
+      ],
+      "timestamp": 1776932992.0582314
+    },
+    "image": "alert_clips\\weapon_20260423_135952.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T14:00:08.287793",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.888,
+          "box": [
+            56,
+            0,
+            544,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1776933003.272516
+    },
+    "image": "alert_clips\\robbery_20260423_140003.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T14:00:15.807381",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 2,
+      "no_mask_count": 2,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 0.93,
+          "box": [
+            12,
+            0,
+            520,
+            477
+          ],
+          "type": "mask"
+        },
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 1.0,
+          "box": [
+            474,
+            0,
+            638,
+            478
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1776933010.3159533
+    },
+    "image": "alert_clips\\mask_20260423_140010.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T14:00:23.009646",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.525,
+          "box": [
+            536,
+            9,
+            640,
+            480
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1776933017.5628006
+    },
+    "image": "alert_clips\\fire_20260423_140017.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T14:00:29.250011",
+    "type": "weapon",
+    "details": {
+      "type": "weapon",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "gun",
+          "conf": 0.572,
+          "box": [
+            556,
+            97,
+            640,
+            346
+          ],
+          "type": "weapon"
+        }
+      ],
+      "timestamp": 1776933017.4611526
+    },
+    "image": "alert_clips\\weapon_20260423_140023.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T14:01:04.769678",
+    "type": "weapon",
+    "details": {
+      "type": "weapon",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "gun",
+          "conf": 0.506,
+          "box": [
+            126,
+            190,
+            482,
+            480
+          ],
+          "type": "weapon"
+        }
+      ],
+      "timestamp": 1776933058.0032315
+    },
+    "image": "alert_clips\\weapon_20260423_140058.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T14:33:45.174833",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.659,
+          "box": [
+            532,
+            13,
+            640,
+            480
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1776934992.9483008
+    },
+    "image": "alert_clips\\fire_20260423_143313.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T14:34:02.980765",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.928,
+          "box": [
+            4,
+            0,
+            554,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1776934993.0720286
+    },
+    "image": "alert_clips\\robbery_20260423_143345.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T14:34:12.573951",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 1,
+      "no_mask_count": 1,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 1.0,
+          "box": [
+            4,
+            0,
+            554,
+            478
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1776934993.522046
+    },
+    "image": "alert_clips\\mask_20260423_143403.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T18:55:19.199754",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.675,
+          "box": [
+            70,
+            61,
+            562,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1776950711.888942
+    },
+    "image": "alert_clips\\robbery_20260423_185512.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T18:55:24.382803",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 1,
+      "no_mask_count": 1,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 0.99,
+          "box": [
+            70,
+            61,
+            562,
+            478
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1776950712.3294568
+    },
+    "image": "alert_clips\\mask_20260423_185519.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T18:55:42.688065",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.532,
+          "box": [
+            2,
+            312,
+            630,
+            477
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1776950736.4431005
+    },
+    "image": "alert_clips\\fire_20260423_185536.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T18:55:48.117383",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.937,
+          "box": [
+            0,
+            165,
+            494,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 6.3,
+      "timestamp": 1776950736.5278835
+    },
+    "image": "alert_clips\\robbery_20260423_185542.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T18:56:19.343127",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 1,
+      "no_mask_count": 1,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 0.96,
+          "box": [
+            102,
+            144,
+            472,
+            478
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1776950770.194446
+    },
+    "image": "alert_clips\\mask_20260423_185610.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T18:56:42.702887",
+    "type": "weapon",
+    "details": {
+      "type": "weapon",
+      "detected": true,
+      "count": 2,
+      "detections": [
+        {
+          "label": "gun",
+          "conf": 0.698,
+          "box": [
+            392,
+            264,
+            572,
+            480
+          ],
+          "type": "weapon"
+        },
+        {
+          "label": "gun",
+          "conf": 0.505,
+          "box": [
+            386,
+            268,
+            568,
+            420
+          ],
+          "type": "weapon"
+        }
+      ],
+      "timestamp": 1776950794.11017
+    },
+    "image": "alert_clips\\weapon_20260423_185634.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T20:22:50.851304",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 2,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.868,
+          "box": [
+            88,
+            184,
+            448,
+            478
+          ],
+          "type": "anomaly"
+        },
+        {
+          "label": "person",
+          "conf": 0.642,
+          "box": [
+            542,
+            351,
+            638,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 2,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1776955963.6237783
+    },
+    "image": "alert_clips\\robbery_20260423_202243.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T20:22:56.599149",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 1,
+      "no_mask_count": 1,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 0.91,
+          "box": [
+            208,
+            246,
+            368,
+            366
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1776955963.7899916
+    },
+    "image": "alert_clips\\mask_20260423_202251.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T20:23:20.321386",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 2,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.817,
+          "box": [
+            94,
+            186,
+            452,
+            478
+          ],
+          "type": "anomaly"
+        },
+        {
+          "label": "person",
+          "conf": 0.556,
+          "box": [
+            540,
+            349,
+            638,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 2,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 333.0,
+      "timestamp": 1776955993.9004242
+    },
+    "image": "alert_clips\\robbery_20260423_202313.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T20:23:34.654191",
+    "type": "weapon",
+    "details": {
+      "type": "weapon",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "gun",
+          "conf": 0.657,
+          "box": [
+            0,
+            289,
+            262,
+            478
+          ],
+          "type": "weapon"
+        }
+      ],
+      "timestamp": 1776956008.0978682
+    },
+    "image": "alert_clips\\weapon_20260423_202328.jpg"
+  },
+  {
+    "timestamp": "2026-04-23T20:23:53.243446",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.65,
+          "box": [
+            28,
+            190,
+            508,
+            480
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1776956027.3729842
+    },
+    "image": "alert_clips\\fire_20260423_202347.jpg"
+  },
+  {
+    "timestamp": "2026-04-25T22:33:24.477430",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 2,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.652,
+          "box": [
+            450,
+            43,
+            636,
+            480
+          ],
+          "type": "fire"
+        },
+        {
+          "label": "fire",
+          "conf": 0.492,
+          "box": [
+            524,
+            45,
+            640,
+            480
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1777136598.3860667
+    },
+    "image": "alert_clips\\fire_20260425_223318.jpg"
+  },
+  {
+    "timestamp": "2026-04-25T22:33:29.952451",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 2,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.819,
+          "box": [
+            0,
+            0,
+            422,
+            478
+          ],
+          "type": "anomaly"
+        },
+        {
+          "label": "person",
+          "conf": 0.779,
+          "box": [
+            390,
+            253,
+            578,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 2,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1777136598.5055573
+    },
+    "image": "alert_clips\\robbery_20260425_223325.jpg"
+  },
+  {
+    "timestamp": "2026-04-25T22:33:34.747547",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 2,
+      "no_mask_count": 2,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 0.76,
+          "box": [
+            0,
+            0,
+            422,
+            478
+          ],
+          "type": "mask"
+        },
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 0.85,
+          "box": [
+            390,
+            253,
+            578,
+            478
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1777136598.7938933
+    },
+    "image": "alert_clips\\mask_20260425_223329.jpg"
+  },
+  {
+    "timestamp": "2026-04-25T22:34:06.522549",
+    "type": "weapon",
+    "details": {
+      "type": "weapon",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "gun",
+          "conf": 0.506,
+          "box": [
+            0,
+            0,
+            640,
+            480
+          ],
+          "type": "weapon"
+        }
+      ],
+      "timestamp": 1777136640.4756389
+    },
+    "image": "alert_clips\\weapon_20260425_223400.jpg"
+  },
+  {
+    "timestamp": "2026-04-25T22:34:36.833257",
+    "type": "weapon",
+    "details": {
+      "type": "weapon",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "gun",
+          "conf": 0.594,
+          "box": [
+            4,
+            0,
+            404,
+            480
+          ],
+          "type": "weapon"
+        }
+      ],
+      "timestamp": 1777136671.3045824
+    },
+    "image": "alert_clips\\weapon_20260425_223431.jpg"
+  },
+  {
+    "timestamp": "2026-04-25T22:35:26.468837",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 1,
+      "no_mask_count": 1,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 0.79,
+          "box": [
+            0,
+            0,
+            444,
+            478
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1777136721.0494556
+    },
+    "image": "alert_clips\\mask_20260425_223521.jpg"
+  },
+  {
+    "timestamp": "2026-04-25T22:35:40.573666",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.781,
+          "box": [
+            228,
+            211,
+            256,
+            249
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1777136734.6747413
+    },
+    "image": "alert_clips\\fire_20260425_223534.jpg"
+  },
+  {
+    "timestamp": "2026-05-05T23:38:52.144364",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 2,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.648,
+          "box": [
+            542,
+            37,
+            640,
+            480
+          ],
+          "type": "fire"
+        },
+        {
+          "label": "fire",
+          "conf": 0.613,
+          "box": [
+            0,
+            181,
+            126,
+            310
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1778004523.2788334
+    },
+    "image": "alert_clips\\fire_20260505_233843.jpg"
+  },
+  {
+    "timestamp": "2026-05-05T23:39:02.801736",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.627,
+          "box": [
+            0,
+            70,
+            402,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1778004533.1938024
+    },
+    "image": "alert_clips\\robbery_20260505_233853.jpg"
+  },
+  {
+    "timestamp": "2026-05-05T23:39:10.794225",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 1,
+      "no_mask_count": 1,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 0.85,
+          "box": [
+            0,
+            70,
+            402,
+            478
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1778004533.324406
+    },
+    "image": "alert_clips\\mask_20260505_233902.jpg"
+  },
+  {
+    "timestamp": "2026-05-05T23:39:22.510170",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.51,
+          "box": [
+            542,
+            37,
+            640,
+            480
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1778004554.7422395
+    },
+    "image": "alert_clips\\fire_20260505_233914.jpg"
+  },
+  {
+    "timestamp": "2026-05-05T23:39:40.107615",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.832,
+          "box": [
+            0,
+            84,
+            398,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 20.5,
+      "timestamp": 1778004570.5397172
+    },
+    "image": "alert_clips\\robbery_20260505_233930.jpg"
+  },
+  {
+    "timestamp": "2026-05-26T18:32:02.860836",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.762,
+          "box": [
+            164,
+            351,
+            398,
+            480
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1779800513.0581388
+    },
+    "image": "alert_clips\\fire_20260526_183153.jpg"
+  },
+  {
+    "timestamp": "2026-05-26T18:32:13.204431",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.883,
+          "box": [
+            96,
+            0,
+            638,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1779800524.7559497
+    },
+    "image": "alert_clips\\robbery_20260526_183205.jpg"
+  },
+  {
+    "timestamp": "2026-05-26T18:32:32.184651",
+    "type": "mask",
+    "details": {
+      "type": "mask",
+      "detected": true,
+      "count": 1,
+      "no_mask_count": 1,
+      "detections": [
+        {
+          "label": "MASK ON \u26a0",
+          "conf": 0.43,
+          "box": [
+            34,
+            15,
+            566,
+            478
+          ],
+          "type": "mask"
+        }
+      ],
+      "timestamp": 1779800543.8408687
+    },
+    "image": "alert_clips\\mask_20260526_183223.jpg"
+  },
+  {
+    "timestamp": "2026-05-26T18:33:04.686761",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.574,
+          "box": [
+            164,
+            90,
+            640,
+            480
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1779800562.989824
+    },
+    "image": "alert_clips\\fire_20260526_183243.jpg"
+  },
+  {
+    "timestamp": "2026-05-26T18:42:03.421420",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 2,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.74,
+          "box": [
+            204,
+            324,
+            464,
+            480
+          ],
+          "type": "fire"
+        },
+        {
+          "label": "fire",
+          "conf": 0.698,
+          "box": [
+            212,
+            24,
+            572,
+            480
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1779801114.4992354
+    },
+    "image": "alert_clips\\fire_20260526_184154.jpg"
+  },
+  {
+    "timestamp": "2026-05-26T18:42:24.954251",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.517,
+          "box": [
+            62,
+            0,
+            528,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 0.0,
+      "timestamp": 1779801114.6354847
+    },
+    "image": "alert_clips\\robbery_20260526_184203.jpg"
+  },
+  {
+    "timestamp": "2026-05-26T18:42:32.463987",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 2,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.74,
+          "box": [
+            204,
+            324,
+            464,
+            480
+          ],
+          "type": "fire"
+        },
+        {
+          "label": "fire",
+          "conf": 0.698,
+          "box": [
+            212,
+            24,
+            572,
+            480
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1779801114.4992354
+    },
+    "image": "alert_clips\\fire_20260526_184225.jpg"
+  },
+  {
+    "timestamp": "2026-05-26T18:42:40.302074",
+    "type": "robbery",
+    "details": {
+      "type": "anomaly",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "conf": 0.801,
+          "box": [
+            58,
+            3,
+            556,
+            478
+          ],
+          "type": "anomaly"
+        }
+      ],
+      "persons_detected": 1,
+      "crowd_flag": false,
+      "motion_flag": false,
+      "motion_speed": 1.4,
+      "timestamp": 1779801154.0918732
+    },
+    "image": "alert_clips\\robbery_20260526_184234.jpg"
+  },
+  {
+    "timestamp": "2026-05-26T18:42:50.773183",
+    "type": "weapon",
+    "details": {
+      "type": "weapon",
+      "detected": true,
+      "count": 1,
+      "detections": [
+        {
+          "label": "gun",
+          "conf": 0.86,
+          "box": [
+            0,
+            0,
+            638,
+            480
+          ],
+          "type": "weapon"
+        }
+      ],
+      "timestamp": 1779801165.008294
+    },
+    "image": "alert_clips\\weapon_20260526_184245.jpg"
+  },
+  {
+    "timestamp": "2026-05-26T18:43:18.893411",
+    "type": "fire",
+    "details": {
+      "type": "fire",
+      "detected": true,
+      "count": 2,
+      "detections": [
+        {
+          "label": "fire",
+          "conf": 0.496,
+          "box": [
+            204,
+            322,
+            504,
+            478
+          ],
+          "type": "fire"
+        },
+        {
+          "label": "fire",
+          "conf": 0.478,
+          "box": [
+            438,
+            15,
+            636,
+            480
+          ],
+          "type": "fire"
+        }
+      ],
+      "heuristic": false,
+      "timestamp": 1779801192.7281585
+    },
+    "image": "alert_clips\\fire_20260526_184312.jpg"
+  }
+]

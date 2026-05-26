@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surveillance AI — Live Monitor</title>
+<link rel="stylesheet" href="/static/css/dashboard.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+</head>
+<body>
+
+<div class="alert-banner" id="alert-banner"><span id="banner-text">ALERT</span></div>
+
+<header>
+  <div class="logo">SURV<span>AI</span>LLANCE &nbsp;·&nbsp; AI MONITOR</div>
+  <div class="status-bar">
+    <span><span class="dot" id="conn-dot"></span>LIVE</span>
+    <span id="uptime-val">00:00:00</span>
+    &nbsp;|&nbsp;<span id="fps-val">0</span> FPS
+    &nbsp;|&nbsp;<span id="frames-val">0</span> FRAMES
+    &nbsp;|&nbsp;<span class="header-mode-pill" id="header-mode-pill">ALL</span>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="tab-btn active" data-tab="detect-tab">📹 Detect</button>
+  <button class="tab-btn"        data-tab="log-tab">📋 Alert Log</button>
+  <button class="tab-btn"        data-tab="stats-tab">📊 Statistics</button>
+  <button class="tab-btn"        data-tab="config-tab">⚙ Config</button>
+</nav>
+
+<!-- ══ TAB 1: DETECT ══════════════════════════════════════════════════════════ -->
+<div class="tab-content active" id="detect-tab">
+  <div class="layout">
+
+    <div class="camera-panel">
+      <img id="camera-feed" src="/video_feed" alt="Live Feed">
+      <div class="cam-overlay"></div>
+      <div class="rec-badge" id="rec-badge"><span class="dot"></span> REC</div>
+    </div>
+
+    <aside class="sidebar">
+
+      <!-- MODE SWITCHER -->
+      <div class="card mode-card">
+        <div class="card-title">⚡ Detection Mode</div>
+        <p class="mode-hint" id="mode-hint">All detectors active simultaneously</p>
+        <div class="mode-grid">
+          <button class="mode-btn active" data-mode="all" id="mode-btn-all">
+            <span class="mode-btn-icon">🔍</span>
+            <span class="mode-btn-label">ALL</span>
+            <span class="mode-btn-sub">Full coverage</span>
+          </button>
+          <button class="mode-btn" data-mode="weapon" id="mode-btn-weapon">
+            <span class="mode-btn-icon">🔫</span>
+            <span class="mode-btn-label">WEAPON</span>
+            <span class="mode-btn-sub">Weapons only</span>
+          </button>
+          <button class="mode-btn" data-mode="fire" id="mode-btn-fire">
+            <span class="mode-btn-icon">🔥</span>
+            <span class="mode-btn-label">FIRE</span>
+            <span class="mode-btn-sub">Fire &amp; smoke</span>
+          </button>
+          <button class="mode-btn" data-mode="anomaly" id="mode-btn-anomaly">
+            <span class="mode-btn-icon">🚨</span>
+            <span class="mode-btn-label">ANOMALY</span>
+            <span class="mode-btn-sub">Person activity</span>
+          </button>
+          <button class="mode-btn" data-mode="mask" id="mode-btn-mask">
+            <span class="mode-btn-icon">😷</span>
+            <span class="mode-btn-label">MASK</span>
+            <span class="mode-btn-sub">Face mask check</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- DETECTION STATUS -->
+      <div class="card">
+        <div class="card-title">⬡ Detection Status</div>
+        <div class="detector-row" id="row-weapon">
+          <div class="detector-icon">🔫</div>
+          <div class="detector-info">
+            <div class="detector-name">WEAPON</div>
+            <div class="detector-status" id="weapon-sub">No threat</div>
+          </div>
+          <div class="status-pill clear" id="weapon-pill">CLEAR</div>
+        </div>
+        <div class="detector-row" id="row-fire">
+          <div class="detector-icon">🔥</div>
+          <div class="detector-info">
+            <div class="detector-name">FIRE / SMOKE</div>
+            <div class="detector-status" id="fire-sub">No threat</div>
+          </div>
+          <div class="status-pill clear" id="fire-pill">CLEAR</div>
+        </div>
+        <div class="detector-row" id="row-robbery">
+          <div class="detector-icon">🚨</div>
+          <div class="detector-info">
+            <div class="detector-name">ANOMALY</div>
+            <div class="detector-status" id="robbery-sub">No threat</div>
+          </div>
+          <div class="status-pill clear" id="robbery-pill">CLEAR</div>
+        </div>
+        <div class="detector-row" id="row-mask">
+          <div class="detector-icon">😷</div>
+          <div class="detector-info">
+            <div class="detector-name">MASK CHECK</div>
+            <div class="detector-status" id="mask-sub">All masked</div>
+          </div>
+          <div class="status-pill clear" id="mask-pill">CLEAR</div>
+        </div>
+      </div>
+
+      <!-- ALERTS TODAY -->
+      <div class="card">
+        <div class="card-title" style="display:flex;justify-content:space-between;align-items:center">
+          <span>📈 Alerts Today</span>
+          <button id="reset-counts-btn" class="btn" style="width:auto;padding:2px 10px;font-size:.7rem">Reset</button>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-box"><div class="stat-val" id="weapon-count">0</div><div class="stat-label">Weapon</div></div>
+          <div class="stat-box"><div class="stat-val" id="fire-count">0</div><div class="stat-label">Fire</div></div>
+          <div class="stat-box"><div class="stat-val" id="robbery-count">0</div><div class="stat-label">Anomaly</div></div>
+          <div class="stat-box"><div class="stat-val" id="mask-count">0</div><div class="stat-label">No Mask</div></div>
+          <div class="stat-box"><div class="stat-val" id="fps-val2">—</div><div class="stat-label">FPS</div></div>
+        </div>
+      </div>
+
+      <!-- RECORDING -->
+      <div class="card">
+        <div class="card-title">🎬 Recording</div>
+        <div class="rec-controls">
+          <button class="btn btn-red"   id="start-rec">⏺ Start</button>
+          <button class="btn btn-green" id="stop-rec" disabled>⏹ Stop</button>
+          <button class="btn"           id="snap-btn">📷 Snap</button>
+        </div>
+      </div>
+
+      <!-- RECENT ALERTS -->
+      <div class="card" style="flex:1">
+        <div class="card-title">🗒 Recent Alerts</div>
+        <div class="ticker-list" id="ticker-list">
+          <div data-placeholder style="color:var(--dim);font-family:'Share Tech Mono',monospace;font-size:.7rem;padding:10px 0;text-align:center">
+            Waiting for events…
+          </div>
+        </div>
+      </div>
+
+    </aside>
+  </div>
+</div>
+
+<!-- ══ TAB 2: LOG ════════════════════════════════════════════════════════════ -->
+<div class="tab-content" id="log-tab">
+  <div class="log-tab">
+    <div class="log-header">
+      <h2>Alert History</h2>
+      <button class="btn" onclick="loadAlertLog()" style="width:auto;padding:6px 18px">↻ Refresh</button>
+    </div>
+    <table id="log-table">
+      <thead><tr><th>Timestamp</th><th>Type</th><th>Reason</th><th>Snapshot</th></tr></thead>
+      <tbody id="log-tbody">
+        <tr><td colspan="4" style="color:var(--dim);text-align:center;padding:30px">Click Refresh to load</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ══ TAB 3: STATISTICS ════════════════════════════════════════════════════ -->
+<div class="tab-content" id="stats-tab">
+  <div class="stats-tab">
+    <h2>System Statistics</h2>
+    <div class="big-stats">
+      <div class="big-stat"><div class="big-stat-val" id="big-fps">—</div><div class="big-stat-label">Live FPS</div></div>
+      <div class="big-stat"><div class="big-stat-val" id="big-frames">—</div><div class="big-stat-label">Total Frames</div></div>
+      <div class="big-stat"><div class="big-stat-val" id="big-total">0</div><div class="big-stat-label">Total Alerts</div></div>
+      <div class="big-stat"><div class="big-stat-val" id="big-uptime">—</div><div class="big-stat-label">Uptime</div></div>
+    </div>
+    <div class="chart-area">
+      <div class="card-title" style="margin-bottom:14px">Cumulative Alert Count Over Time</div>
+      <canvas id="alert-chart" height="90"></canvas>
+    </div>
+  </div>
+</div>
+
+<!-- ══ TAB 4: CONFIG ════════════════════════════════════════════════════════ -->
+<div class="tab-content" id="config-tab">
+  <div class="config-tab">
+    <h2>System Configuration</h2>
+
+    <div class="config-group">
+      <div class="config-group-title">Confidence Thresholds</div>
+      <div class="config-row">
+        <div><div class="config-label">Weapon</div><div class="config-desc">Lower = more sensitive</div></div>
+        <div class="slider-wrap"><input type="range" id="weapon-conf-slider" min="0.10" max="0.95" step="0.05" value="0.50"><span class="slider-val" id="weapon-conf-slider-val">0.50</span></div>
+      </div>
+      <div class="config-row">
+        <div><div class="config-label">Fire / Smoke</div><div class="config-desc">Lower = more sensitive</div></div>
+        <div class="slider-wrap"><input type="range" id="fire-conf-slider" min="0.10" max="0.95" step="0.05" value="0.40"><span class="slider-val" id="fire-conf-slider-val">0.40</span></div>
+      </div>
+      <div class="config-row">
+        <div><div class="config-label">Anomaly</div><div class="config-desc">Lower = more sensitive</div></div>
+        <div class="slider-wrap"><input type="range" id="robbery-conf-slider" min="0.10" max="0.95" step="0.05" value="0.50"><span class="slider-val" id="robbery-conf-slider-val">0.50</span></div>
+      </div>
+      <div class="config-row">
+        <div><div class="config-label">Mask Detection</div><div class="config-desc">Lower = more sensitive</div></div>
+        <div class="slider-wrap"><input type="range" id="mask-conf-slider" min="0.10" max="0.95" step="0.05" value="0.45"><span class="slider-val" id="mask-conf-slider-val">0.45</span></div>
+      </div>
+      <div class="config-row">
+        <div><div class="config-label">Alert Cooldown (sec)</div><div class="config-desc">Min seconds between repeat alerts</div></div>
+        <div class="slider-wrap"><input type="range" id="cooldown-slider" min="5" max="120" step="5" value="30"><span class="slider-val" id="cooldown-slider-val">30</span></div>
+      </div>
+    </div>
+
+    <div class="config-group">
+      <div class="config-group-title">Enable / Disable Detectors <span style="font-size:.72rem;color:var(--dim);font-weight:400">(applies only in ALL mode)</span></div>
+      <div class="config-row"><div><div class="config-label">Weapon Detector</div></div><label class="toggle"><input type="checkbox" id="weapon-toggle" checked><span class="toggle-slider"></span></label></div>
+      <div class="config-row"><div><div class="config-label">Fire Detector</div></div><label class="toggle"><input type="checkbox" id="fire-toggle" checked><span class="toggle-slider"></span></label></div>
+      <div class="config-row"><div><div class="config-label">Anomaly Detector</div></div><label class="toggle"><input type="checkbox" id="anomaly-toggle" checked><span class="toggle-slider"></span></label></div>
+      <div class="config-row"><div><div class="config-label">Mask Detector</div><div class="config-desc">Flags persons without face masks</div></div><label class="toggle"><input type="checkbox" id="mask-toggle" checked><span class="toggle-slider"></span></label></div>
+    </div>
+
+    <div class="config-group">
+      <div class="config-group-title">Notifications &amp; Recording</div>
+      <div class="config-row"><div><div class="config-label">SMS Alerts (Twilio)</div><div class="config-desc">Requires Twilio keys in .env</div></div><label class="toggle"><input type="checkbox" id="sms-toggle"><span class="toggle-slider"></span></label></div>
+      <div class="config-row"><div><div class="config-label">Auto-Record on Alert</div><div class="config-desc">Saves MP4 clip to alert_clips/</div></div><label class="toggle"><input type="checkbox" id="record-toggle" checked><span class="toggle-slider"></span></label></div>
+    </div>
+
+    <button class="save-btn" id="save-settings">SAVE SETTINGS</button>
+    <div class="save-msg" id="save-msg">✓ Settings applied</div>
+  </div>
+</div>
+
+<script src="/static/js/dashboard.js"></script>
+</body>
+</html>
